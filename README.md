@@ -1,4 +1,4 @@
-# Student API with Gin (Homework 4)
+# Assignment 1: Student details with Gin API
 
 ## How to Run
 1. Open terminal and move into the `go-api-gin` directory.
